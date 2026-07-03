@@ -1,4 +1,4 @@
-# 
+# Lightweight SecureSense package. Download and install with multi-language and python-compatible — fast, secure, and easy to use.
 
 
 
